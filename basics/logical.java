@@ -17,5 +17,7 @@ public class logical {
         System.out.println(b >= 18 || b <= 75);
         System.out.println(!(a > 18));
 
+        sc.close();
+
     }
 }
