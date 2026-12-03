@@ -10,12 +10,17 @@ public class sumofdigits {
         System.out.print("Enter the digit : ");
         int num = sc.nextInt();
 
-        int count = 0;
+        int sum = 0;
+        num = Math.abs(num);
 
-        if (num == 0) {
-            count = 0;
-        } else {
-            num = Maths.abs(num);
+        while (num > 0) {
+            int digit = num % 10;
+            sum = sum + digit;
+            num = num / 10;
         }
+
+        System.out.println("Sum of digits = " + sum);
+        sc.close();
+
     }
 }
